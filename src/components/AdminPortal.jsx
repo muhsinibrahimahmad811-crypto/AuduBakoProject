@@ -4,8 +4,6 @@ import { registerBiometric, authenticateBiometric } from '../utils/webauthn';
 import StatsOverview from './StatsOverview';
 import AttendanceTable from './AttendanceTable';
 import ExportButton from './ExportButton';
-import AdminGeofenceSettings from './AdminGeofenceSettings';
-import BulkStaffUpload from './BulkStaffUpload';
 
 export default defineComponent({
   name: 'AdminPortal',
